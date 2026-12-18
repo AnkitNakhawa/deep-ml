@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:09:50.744Z",
+  "generated_at": "2026-12-24T07:09:53.352Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -91,6 +91,71 @@
       "last_pushed_at": "2026-12-17T23:27:22.051Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:1220": {
+      "kind": "problem",
+      "id": "1220",
+      "title": "Create and Inspect a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1220",
+      "path": "problems/1220-create-and-inspect-a-tensor",
+      "first_solved_at": "2026-12-18T00:12:04.346Z",
+      "last_pushed_at": "2026-12-18T00:12:04.346Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:1221": {
+      "kind": "problem",
+      "id": "1221",
+      "title": "Reshape and Transpose a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1221",
+      "path": "problems/1221-reshape-and-transpose-a-tensor",
+      "first_solved_at": "2026-12-18T05:33:47.441Z",
+      "last_pushed_at": "2026-12-18T05:33:47.441Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:883": {
+      "kind": "problem",
+      "id": "883",
+      "title": "Implement a Linear Layer Forward Pass with Matrix Multiplication",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/883",
+      "path": "problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication",
+      "first_solved_at": "2026-12-18T05:52:27.117Z",
+      "last_pushed_at": "2026-12-18T05:52:27.117Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:1222": {
+      "kind": "problem",
+      "id": "1222",
+      "title": "Gradient of a Square with Autograd",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1222",
+      "path": "problems/1222-gradient-of-a-square-with-autograd",
+      "first_solved_at": "2026-12-18T06:19:56.691Z",
+      "last_pushed_at": "2026-12-18T06:19:56.691Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:887": {
+      "kind": "problem",
+      "id": "887",
+      "title": "Build an MLP with nn.Sequential",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/887",
+      "path": "problems/0887-build-an-mlp-with-nn-sequential",
+      "first_solved_at": "2026-12-18T07:14:32.251Z",
+      "last_pushed_at": "2026-12-18T07:14:32.251Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
