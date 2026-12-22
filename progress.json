@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:09:53.352Z",
+  "generated_at": "2026-12-24T07:09:55.562Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -156,6 +156,32 @@
       "last_pushed_at": "2026-12-18T07:14:32.251Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:47": {
+      "kind": "problem",
+      "id": "47",
+      "title": "Implement Gradient Descent Variants with MSE Loss",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/47",
+      "path": "problems/0047-implement-gradient-descent-variants-with-mse-loss",
+      "first_solved_at": "2026-12-22T03:26:09.131Z",
+      "last_pushed_at": "2026-12-22T03:26:09.131Z",
+      "language": "python",
+      "lines": 56
+    },
+    "problem:146": {
+      "kind": "problem",
+      "id": "146",
+      "title": "Momentum Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/146",
+      "path": "problems/0146-momentum-optimizer",
+      "first_solved_at": "2026-12-22T03:52:12.417Z",
+      "last_pushed_at": "2026-12-22T03:52:12.417Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
